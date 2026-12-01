@@ -37,15 +37,15 @@
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=Twinkym&theme=onedark)](https://github.com/Twinkym/github-profile-trophy)
 <!--START_SECTION:waka-->
-**🕐 Total Coding Time**: 5 hrs 56 mins
+**🕐 Total Coding Time**: 5 hrs 59 mins
 
 **💻 Programming Languages**:
 ```text
-HTML            ███████████░░░░░░░░░░░░░░ 44.79% 2 hrs 42 mins
-JavaScript      ████████░░░░░░░░░░░░░░░░░ 30.91% 1 hr 52 mins
-SCSS            █████░░░░░░░░░░░░░░░░░░░░ 18.64% 1 hr 7 mins
-JSON            █░░░░░░░░░░░░░░░░░░░░░░░░  3.38% 12 mins
-Other           ░░░░░░░░░░░░░░░░░░░░░░░░░  1.84% 6 mins
+HTML            ███████████░░░░░░░░░░░░░░ 45.28% 2 hrs 45 mins
+JavaScript      ████████░░░░░░░░░░░░░░░░░ 30.64% 1 hr 52 mins
+SCSS            █████░░░░░░░░░░░░░░░░░░░░ 18.47% 1 hr 7 mins
+JSON            █░░░░░░░░░░░░░░░░░░░░░░░░  3.35% 12 mins
+Other           ░░░░░░░░░░░░░░░░░░░░░░░░░  1.82% 6 mins
 ```
 
 **🛠️ Editors**:
