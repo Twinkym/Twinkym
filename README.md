@@ -37,15 +37,15 @@
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=Twinkym&theme=onedark)](https://github.com/Twinkym/github-profile-trophy)
 <!--START_SECTION:waka-->
-**🕐 Total Coding Time**: 9 hrs 43 mins
+**🕐 Total Coding Time**: 12 hrs 7 mins
 
 **💻 Programming Languages**:
 ```text
-HTML            █████████░░░░░░░░░░░░░░░░ 36.71% 3 hrs 36 mins
-JavaScript      █████████░░░░░░░░░░░░░░░░ 34.43% 3 hrs 23 mins
-CSS             ███░░░░░░░░░░░░░░░░░░░░░░ 12.04% 1 hr 11 mins
-SCSS            ███░░░░░░░░░░░░░░░░░░░░░░ 11.46% 1 hr 7 mins
-JSON            █░░░░░░░░░░░░░░░░░░░░░░░░  2.93% 17 mins
+JavaScript      █████████░░░░░░░░░░░░░░░░ 37.92% 4 hrs 38 mins
+HTML            █████████░░░░░░░░░░░░░░░░ 36.29% 4 hrs 26 mins
+CSS             ███░░░░░░░░░░░░░░░░░░░░░░ 12.25% 1 hr 29 mins
+SCSS            ██░░░░░░░░░░░░░░░░░░░░░░░  9.22% 1 hr 7 mins
+JSON            █░░░░░░░░░░░░░░░░░░░░░░░░  2.36% 17 mins
 ```
 
 **🛠️ Editors**:
@@ -60,9 +60,9 @@ Windows         █████████████████████�
 
 **📂 Projects**:
 ```text
-PORTFOLIOKIRGO                 ████████████████░░░░░░░░░ 62.07%
-LISTA-DE-TAREAS                ████████░░░░░░░░░░░░░░░░░ 31.59%
-TAREAS                         ██░░░░░░░░░░░░░░░░░░░░░░░  6.34%
+PORTFOLIOKIRGO                 ████████████░░░░░░░░░░░░░ 49.94%
+LISTA-DE-TAREAS                ███████████░░░░░░░░░░░░░░ 44.96%
+TAREAS                         █░░░░░░░░░░░░░░░░░░░░░░░░  5.10%
 ```
 
 <!--END_SECTION:waka-->
