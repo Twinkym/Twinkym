@@ -37,15 +37,14 @@
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=Twinkym&theme=onedark)](https://github.com/Twinkym/github-profile-trophy)
 <!--START_SECTION:waka-->
-**🕐 Total Coding Time**: 6 hrs 9 mins
+**🕐 Total Coding Time**: 2 hrs 25 mins
 
 **💻 Programming Languages**:
 ```text
-JavaScript      ███████████░░░░░░░░░░░░░░ 44.98% 2 hrs 45 mins
-HTML            ███████░░░░░░░░░░░░░░░░░░ 27.20% 1 hr 40 mins
-CSS             ██████░░░░░░░░░░░░░░░░░░░ 23.92% 1 hr 28 mins
-Markdown        █░░░░░░░░░░░░░░░░░░░░░░░░  2.08% 7 mins
-JSON            ░░░░░░░░░░░░░░░░░░░░░░░░░  1.82% 6 mins
+JavaScript      █████████████░░░░░░░░░░░░ 51.68% 1 hr 14 mins
+HTML            █████████░░░░░░░░░░░░░░░░ 34.16% 49 mins
+CSS             ███░░░░░░░░░░░░░░░░░░░░░░ 12.98% 18 mins
+JSON            ░░░░░░░░░░░░░░░░░░░░░░░░░  1.17% 1 min
 ```
 
 **🛠️ Editors**:
@@ -60,9 +59,8 @@ Windows         █████████████████████�
 
 **📂 Projects**:
 ```text
-LISTA-DE-TAREAS                ██████████████████████░░░ 89.39%
-TAREAS                         ███░░░░░░░░░░░░░░░░░░░░░░ 10.15%
-node-rest-api                  ░░░░░░░░░░░░░░░░░░░░░░░░░  0.46%
+LISTA-DE-TAREAS                █████████████████████████ 98.83%
+node-rest-api                  ░░░░░░░░░░░░░░░░░░░░░░░░░  1.17%
 ```
 
 <!--END_SECTION:waka-->
